@@ -1,0 +1,13 @@
+.git
+.env
+.pytest_cache
+__pycache__
+*.pyc
+counter-infra/
+docs/
+tests/
+scripts/
+.github/
+.mypy_cache
+.ruff_cache
+*.egg-info

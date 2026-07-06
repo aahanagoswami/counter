@@ -1,0 +1,9 @@
+{
+  "name": "billing-detacher",
+  "version": "1.0.0",
+  "description": "Cloud Function to programmatically detach billing account from project upon budget limits.",
+  "main": "index.js",
+  "dependencies": {
+    "@google-cloud/billing": "^3.1.0"
+  }
+}

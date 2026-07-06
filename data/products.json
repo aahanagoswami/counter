@@ -1,0 +1,162 @@
+[
+  {
+    "id": "PROD-001",
+    "name": "Wireless Noise-Canceling Headphones",
+    "category": "electronics",
+    "price": 149.99,
+    "description": "Premium over-ear headphones with active noise cancellation, 30-hour battery life, and Bluetooth 5.3.",
+    "inventory_count": 45
+  },
+  {
+    "id": "PROD-002",
+    "name": "USB-C Fast Charging Hub",
+    "category": "electronics",
+    "price": 49.99,
+    "description": "7-in-1 USB-C hub with 100W power delivery, 4K HDMI, SD card reader, and three USB 3.0 ports.",
+    "inventory_count": 120
+  },
+  {
+    "id": "PROD-003",
+    "name": "Portable Bluetooth Speaker",
+    "category": "electronics",
+    "price": 79.99,
+    "description": "Waterproof IPX7 portable speaker with 360-degree sound, 20-hour battery, and built-in microphone.",
+    "inventory_count": 0
+  },
+  {
+    "id": "PROD-004",
+    "name": "Mechanical Gaming Keyboard",
+    "category": "electronics",
+    "price": 129.99,
+    "description": "RGB mechanical keyboard with Cherry MX switches, aluminum frame, and programmable macro keys.",
+    "inventory_count": 32
+  },
+  {
+    "id": "PROD-005",
+    "name": "Wireless Ergonomic Mouse",
+    "category": "electronics",
+    "price": 69.99,
+    "description": "Ergonomic vertical mouse with adjustable DPI up to 4000, quiet clicks, and USB-C rechargeable battery.",
+    "inventory_count": 78
+  },
+  {
+    "id": "PROD-006",
+    "name": "4K Webcam with Ring Light",
+    "category": "electronics",
+    "price": 89.99,
+    "description": "Ultra HD webcam with built-in ring light, auto-focus, dual noise-canceling microphones, and privacy shutter.",
+    "inventory_count": 55
+  },
+  {
+    "id": "PROD-007",
+    "name": "Merino Wool Crew Neck Sweater",
+    "category": "clothing",
+    "price": 89.99,
+    "description": "100% merino wool sweater, temperature-regulating, machine washable. Available in navy, charcoal, and forest green.",
+    "inventory_count": 60
+  },
+  {
+    "id": "PROD-008",
+    "name": "Stretch Chino Pants",
+    "category": "clothing",
+    "price": 59.99,
+    "description": "Slim-fit chino pants with 2% stretch fabric for comfort. Wrinkle-resistant, available in 6 colors.",
+    "inventory_count": 95
+  },
+  {
+    "id": "PROD-009",
+    "name": "Waterproof Hiking Jacket",
+    "category": "clothing",
+    "price": 199.99,
+    "description": "3-layer Gore-Tex hiking jacket with sealed seams, adjustable hood, and pit zips for ventilation.",
+    "inventory_count": 22
+  },
+  {
+    "id": "PROD-010",
+    "name": "Classic Leather Belt",
+    "category": "clothing",
+    "price": 39.99,
+    "description": "Full-grain Italian leather belt with brushed nickel buckle. 1.25 inches wide, available in brown and black.",
+    "inventory_count": 0
+  },
+  {
+    "id": "PROD-011",
+    "name": "Performance Running Socks (3-Pack)",
+    "category": "clothing",
+    "price": 24.99,
+    "description": "Moisture-wicking cushioned running socks with arch support and blister-free guarantee.",
+    "inventory_count": 200
+  },
+  {
+    "id": "PROD-012",
+    "name": "Cast Iron Dutch Oven",
+    "category": "home",
+    "price": 79.99,
+    "description": "6-quart enameled cast iron dutch oven. Oven-safe to 500°F, dishwasher safe, with self-basting lid.",
+    "inventory_count": 30
+  },
+  {
+    "id": "PROD-013",
+    "name": "Bamboo Cutting Board Set",
+    "category": "home",
+    "price": 34.99,
+    "description": "Set of 3 organic bamboo cutting boards with juice grooves. Naturally antimicrobial and knife-friendly.",
+    "inventory_count": 85
+  },
+  {
+    "id": "PROD-014",
+    "name": "Smart LED Desk Lamp",
+    "category": "home",
+    "price": 59.99,
+    "description": "Adjustable LED desk lamp with 5 color temperatures, USB charging port, and touch controls. 50,000-hour lifespan.",
+    "inventory_count": 42
+  },
+  {
+    "id": "PROD-015",
+    "name": "Memory Foam Pillow",
+    "category": "home",
+    "price": 44.99,
+    "description": "Cooling gel-infused memory foam pillow with bamboo-derived rayon cover. CertiPUR-US certified.",
+    "inventory_count": 110
+  },
+  {
+    "id": "PROD-016",
+    "name": "Stainless Steel Water Bottle",
+    "category": "home",
+    "price": 29.99,
+    "description": "32oz double-wall vacuum insulated water bottle. Keeps drinks cold 24 hours or hot 12 hours. BPA-free.",
+    "inventory_count": 0
+  },
+  {
+    "id": "PROD-017",
+    "name": "Yoga Mat with Alignment Lines",
+    "category": "sports",
+    "price": 49.99,
+    "description": "6mm thick non-slip yoga mat with body alignment lines. TPE eco-friendly material, includes carry strap.",
+    "inventory_count": 65
+  },
+  {
+    "id": "PROD-018",
+    "name": "Adjustable Dumbbell Set",
+    "category": "sports",
+    "price": 299.99,
+    "description": "Adjustable dumbbells from 5 to 52.5 lbs each. Quick-change weight selection dial, replaces 15 sets of weights.",
+    "inventory_count": 15
+  },
+  {
+    "id": "PROD-019",
+    "name": "Resistance Bands Set",
+    "category": "sports",
+    "price": 19.99,
+    "description": "Set of 5 resistance bands (10-50 lbs) with door anchor, handles, and ankle straps. Includes workout guide.",
+    "inventory_count": 150
+  },
+  {
+    "id": "PROD-020",
+    "name": "Insulated Trail Running Vest",
+    "category": "sports",
+    "price": 119.99,
+    "description": "Lightweight insulated running vest with 2L hydration bladder pocket, reflective strips, and 6 gel pockets.",
+    "inventory_count": 28
+  }
+]

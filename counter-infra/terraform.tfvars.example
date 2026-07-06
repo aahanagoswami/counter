@@ -1,0 +1,11 @@
+# GCP Project configuration
+project_id      = "your-gcp-project-id"
+region          = "us-central1"
+billing_account = "012345-6789AB-CDEF01"
+
+# Budget settings
+monthly_budget  = 20
+
+# Feature toggles
+enable_apigee   = true  # Set to false to bypass Apigee setup (saves cost/time)
+use_pinecone    = false # Set to true to bypass Vertex Vector Search indexing setup

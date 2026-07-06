@@ -1,0 +1,23 @@
+[
+  {
+    "id": "BUYER-001",
+    "name": "Alex Chen",
+    "preferences": ["electronics", "sports"],
+    "budget_max": 500.00,
+    "location": "San Francisco, CA"
+  },
+  {
+    "id": "BUYER-002",
+    "name": "Maria Santos",
+    "preferences": ["clothing", "home"],
+    "budget_max": 300.00,
+    "location": "Austin, TX"
+  },
+  {
+    "id": "BUYER-003",
+    "name": "Jordan Park",
+    "preferences": ["electronics", "home"],
+    "budget_max": 1000.00,
+    "location": "New York, NY"
+  }
+]
